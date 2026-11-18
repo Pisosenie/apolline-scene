@@ -5,6 +5,11 @@ edition = "2024"
 license = "MIT OR Apache-2.0"
 description = "A renderer for Wallpaper Engine scenes, in Rust on GLES, written clean-room"
 repository = "https://github.com/Pisosenie/apolline-scene"
+homepage = "https://pisosenie.github.io/apolline-wall/"
+readme = "README.md"
+keywords = ["wallpaper-engine", "wallpaper", "renderer", "opengl", "gles"]
+categories = ["rendering", "graphics"]
+exclude = ["tools/", "AGENTS.md", ".github/"]
 
 [dependencies]
 libc = "0.2"

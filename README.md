@@ -75,11 +75,11 @@ tools/render-all.sh $ws $assets
 
 ## Using it as a library
 
-It isn't on crates.io; depend on it from git:
+It's on [crates.io](https://crates.io/crates/apolline-scene):
 
 ```toml
 [dependencies]
-apolline-scene = { git = "https://github.com/Pisosenie/apolline-scene" }
+apolline-scene = "0.2"
 glow = "0.16"
 ```
 
